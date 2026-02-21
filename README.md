@@ -1,3 +1,14 @@
+---
+title: Customer Churn Prediction
+emoji: 📊
+colorFrom: blue
+colorTo: red
+sdk: streamlit
+sdk_version: 1.44.1
+app_file: app.py
+pinned: false
+---
+
 # 📊 Customer Churn Prediction
 
 A complete **Customer Churn Prediction** project built using **Machine Learning** and deployed with **Streamlit**.  
@@ -74,6 +85,13 @@ streamlit run app.py
 ```
 ---
 
+
+## 🤗 Deploy on Hugging Face Spaces
+
+This project is configured for one-click deployment on [Hugging Face Spaces](https://huggingface.co/spaces).
+See the [Hugging Face Deployment Guide](HUGGINGFACE_DEPLOYMENT.md) for detailed step-by-step instructions.
+
+---
 
 ## 👩‍💻 Author
 
